@@ -1,4 +1,4 @@
-# 📄 ATS Resume Optimizer – Detailed Documentation
+# 📄 ATSify (ATS Resume Optimizer) – Detailed Documentation
 
 An AI-assisted web application that compares your resume against a job description and generates ATS‑friendly bullet points, missing keyword insights, and a match score to help improve your resume for automated screening systems.
 
@@ -7,7 +7,7 @@ An AI-assisted web application that compares your resume against a job descripti
 # 📁 Project Structure (Detailed)
 
 ```
-ATS-Resume-Optimizer/
+ATSify/
 │
 ├── app.py
 │   ├── Flask backend for running the web server
